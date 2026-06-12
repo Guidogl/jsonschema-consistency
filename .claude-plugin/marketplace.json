@@ -1,0 +1,22 @@
+{
+  "name": "jsonschema-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Python jsonschema code \u2014 dialect-matched validators, opt-in format checking, iter_errors for full reports, referencing over RefResolver.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "jsonschema-consistency",
+      "description": "Write and review Python jsonschema code \u2014 dialect-matched validators, opt-in format checking, iter_errors for full reports, referencing over RefResolver.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
